@@ -13,8 +13,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>mpv-synth: A media player for Windows built for how people actually watch things</title>
-  <meta name="description" content="mpv-synth is a modern Windows media player with frame interpolation, automatic HDR colour management, a filmstrip timeline, OpenSubtitles integration, and browser streaming." />
-  <link rel="icon" type="image/png" href="mpv-logo.png" />
+  <meta name="description" content="mpv-synth is a modern Windows media player with frame interpolation, automatic HDR colour management, a filmstrip timeline and OpenSubtitles integration. One app installs it, keeps it updated and lets you change every setting without editing a text file." />
+  <link rel="icon" type="image/png" href="app-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Figtree:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -472,17 +472,18 @@
 <!-- ══ NAV ══ -->
 <nav id="nav">
   <a href="#" class="nav-logo">
-    <img src="mpv-logo.png" alt="mpv-synth icon" />
+    <img src="app-icon.png" alt="mpv-synth icon" />
     <span>mpv-synth</span>
   </a>
   <div class="nav-links">
     <a href="#about">About</a>
     <a href="#quickstart">Quick Start</a>
     <a href="#features">Features</a>
+    <a href="#app">The App</a>
     <a href="#installation">Install</a>
     <a href="#usage">Usage</a>
     <a href="#support">Support</a>
-    <a href="https://github.com/AJCrowley/mpv-synth/releases/latest/download/mpv-synth.zip" class="nav-cta">
+    <a href="https://github.com/AJCrowley/mpv-synth/releases/latest" class="nav-cta">
       Download
     </a>
   </div>
@@ -493,21 +494,45 @@
   <div class="hero-bg"></div>
   <div class="hero-grain"></div>
   <div class="hero-inner">
-    <div class="hero-badge"><span></span> Free &amp; open source · Windows</div>
+    <div class="hero-badge"><span></span> Free Media Player · Windows</div>
     <h1>Media playback the way it<br /><em>should</em> work on Windows.</h1>
     <p class="hero-sub">
-      mpv-synth is a Windows media player built on mpv, with frame interpolation,
-      automatic HDR colour management, a filmstrip timeline, OpenSubtitles
-      integration, and one-click browser streaming.
+      <p style="margin-top:16px">
+        When I switched back to Windows after years on macOS, I was shocked at how bad the media player situation is.
+        I wanted a modern, fast, and flexible player that just works, that played the next episode when watching
+        a series without having to mess around with useless windows and open files manually.
+        All that I could find were media players built
+        out of Windows 2000 forms components that looked like they belonged in a museum. 
+        Windows that sat around after they had finished doing anything, ugly GUI, and DolbyVision HDR content that
+        rendered in a green and purple hue that many of you will be familiar with.
+      </p>
+      <p style="margin-top:16px">
+        So I built a media player that looked modern, felt like it was integrated into the OS, and provided smoother playback
+        with frame interpolation.
+
+        The only remaining issue was that due to install and update shell scripts and settings hidden in text files, it wasn't
+        exactly accessible to people without a strong technical background. So I built a GUI that installs the player, keeps
+        it up to date, and lets you change every setting without touching a text file.
+      </p>
+      <p style="margin:16px 0">
+        mpv-synth is a Windows media player built on mpv, with frame interpolation,
+        automatic HDR colour management, a filmstrip timeline and OpenSubtitles
+        integration. One app installs it, keeps it up to date, and lets you change
+        every setting without touching a text file.
+      </p>      
     </p>
     <div class="hero-actions">
-      <a href="https://github.com/AJCrowley/mpv-synth/releases/latest/download/mpv-synth.zip" class="btn btn-primary">
+      <a href="https://github.com/AJCrowley/mpv-synth/releases/latest" class="btn btn-primary">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
         Download mpv-synth
       </a>
       <a href="https://github.com/AJCrowley/mpv-synth/" target="_blank" class="btn btn-secondary">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
         View on GitHub
+      </a>
+      <a href="manual.pdf" class="btn btn-secondary">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="16" y2="17"/></svg>
+        User manual (PDF)
       </a>
     </div>
     <div class="hero-screenshot reveal">
@@ -556,12 +581,12 @@
       <div class="step reveal">
         <div class="step-num">1</div>
         <div class="step-body">
-          <h3>Download and extract</h3>
-          <p>Download the zip and extract it where you want the installation to live. <code>C:\Program Files\</code> is the recommended location.</p>
+          <h3>Download the app</h3>
+          <p>Download the app zip from the latest release and extract it anywhere.</p>
           <p style="margin-top:16px">
-            <a href="https://github.com/AJCrowley/mpv-synth/releases/latest/download/mpv-synth.zip" class="btn btn-primary" style="font-size:14px; padding:10px 20px;">
+            <a href="https://github.com/AJCrowley/mpv-synth/releases/latest" class="btn btn-primary" style="font-size:14px; padding:10px 20px;">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-              Download mpv-synth.zip
+              Download the app
             </a>
           </p>
         </div>
@@ -569,18 +594,21 @@
       <div class="step reveal reveal-delay-1">
         <div class="step-num">2</div>
         <div class="step-body">
-          <h3>Run INSTALL.BAT (or right click and Run as Administrator in Windows 10)</h3>
-          <p>This single script downloads the latest versions of mpv, ffmpeg, ffprobe, yt-dlp, and VapourSynth<sup>*</sup>; registers file associations; creates Start Menu and AutoPlay entries; then removes itself.</p>
-          <p><strong>The install is interactive</strong>. Read the prompts as they appear. Defaults are set to the recommended choices throughout, with one exception: if your machine is more than roughly a decade old, choose <code>x86_64</code> at the first prompt rather than the default <code>x86_64-v3</code>. Any modern hardware should handle v3 fine.</p>
+          <h3>Run mpv-synth.exe and press Install</h3>
+          <p>Accept the Windows administrator prompt: the app needs it to install into <code>C:\Program Files</code> and register the player with Windows. Choose your options, or keep the recommended ones, and press <strong>Install</strong>. The app downloads and sets up everything the player needs.</p>
+          <p style="margin-top:8px; color: var(--text-3); font-size: 14px;">If Windows SmartScreen warns about an unrecognised app, choose <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
         </div>
       </div>
       <div class="step reveal reveal-delay-2">
         <div class="step-num">3</div>
         <div class="step-body">
           <h3>Double-click a video</h3>
-          <p>mpv-synth registers itself as the default handler for common video formats. If Windows asks which app to use, select mpv-synth and tick <strong>"Always"</strong>. That's it. Everything else is handled automatically from this point forward.</p>
+          <p>mpv-synth registers itself as the default handler for common video formats. If Windows asks which app to use, select mpv-synth and tick <strong>"Always"</strong>. Everything else is handled automatically from this point forward.</p>
         </div>
       </div>
+    </div>
+    <div class="callout reveal" style="margin-top: 24px;">
+      Prefer scripts to apps? The original script-based install is still maintained. See the <a href="#installation" style="color: var(--purple-ll);">install section</a>.
     </div>
   </div>
 </section>
@@ -630,14 +658,74 @@
     </div>
     <div class="feature-card reveal">
       <div class="feature-icon">🔄</div>
-      <h3>Self-updating</h3>
-      <p>Press <kbd>U</kbd> (upper case, so <kbd>Shift+u</kbd> works or just the letter if caps lock is on) from within the player to pull the latest versions of mpv, ffmpeg, yt-dlp, plugins, and the updater itself. The entire toolchain stays current with a single keypress, or run <code>updater.bat</code> directly without opening the player.</p>
+      <h3>Install &amp; Update in One App</h3>
+      <p>The mpv-synth app installs mpv, ffmpeg, yt-dlp, VapourSynth and everything else, then keeps all of it current with one click. When an update changes a setting you've also changed, it asks you, side by side, and never overwrites your choice unasked.</p>
     </div>
     <div class="feature-card reveal reveal-delay-1">
-      <div class="feature-icon">📝</div>
-      <h3>Config Editor</h3>
-      <p>The config-editor plugin lets you open any conf file in your text editor or IDE of choice, straight from the right-click menu. Press <kbd>E</kbd> for mpv.conf, <kbd>I</kbd> for input.conf, or pick from the menu. Set your preferred editor once and it's one keypress away.</p>
+      <div class="feature-icon">🎚</div>
+      <h3>Settings Without Text Files</h3>
+      <p>Every mpv setting and every plugin setting, explained in plain language, with the right control for each one: switches, drop-downs, sliders, tag boxes and a colour picker. Basic, Advanced and Expert levels keep it as simple or as deep as you like.</p>
     </div>
+    <div class="feature-card reveal reveal-delay-2">
+      <div class="feature-icon">⌨️</div>
+      <h3>Menu &amp; Shortcut Editor</h3>
+      <p>Change any keyboard or mouse binding by pressing the keys you want, and arrange the right-click menu with a simple path like <code>Tools &gt; Toggle Border</code>. Revert to the defaults whenever you like.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ APP ══ -->
+<section id="app">
+  <div class="section-label">The app</div>
+  <h2>Install it. Update it. Make it yours.</h2>
+  <p class="lead reveal">mpv has always been powerful, and it has always needed text files and scripts to set up. The mpv-synth app takes those away. It checks your PC and picks the right build, keeps every component up to date, and changes every setting with the right kind of control. Light and dark, in 21 languages.</p>
+
+  <div class="screenshot-pair reveal">
+    <figure class="screenshot-item">
+      <img src="app-install-dark.png" alt="The mpv-synth app install screen" loading="lazy" decoding="async" />
+      <figcaption><strong>Guided install</strong> → it checks your PC, recommends the right player build and picture mode, and sets your language and subtitles</figcaption>
+    </figure>
+    <figure class="screenshot-item">
+      <img src="app-update-dark.png" alt="The mpv-synth app update screen" loading="lazy" decoding="async" />
+      <figcaption><strong>One-click updates</strong> → every component, the version you have and the newest available, with export and import of your settings</figcaption>
+    </figure>
+  </div>
+
+  <div class="screenshot-pair reveal" style="margin-top: 24px;">
+    <figure class="screenshot-item">
+      <img src="app-shortcuts-dark.png" alt="The Menu and Shortcuts tab" loading="lazy" decoding="async" />
+      <figcaption><strong>Menu &amp; Shortcuts</strong> → every binding and its place in the right-click menu, searchable and editable</figcaption>
+    </figure>
+    <figure class="screenshot-item">
+      <img src="app-shortcut-edit-dark.png" alt="Editing a keyboard shortcut" loading="lazy" decoding="async" />
+      <figcaption><strong>Press the keys you want</strong> → no key names to look up, and the right-click menu path in the same dialog</figcaption>
+    </figure>
+  </div>
+
+  <div class="screenshot-pair reveal" style="margin-top: 24px;">
+    <figure class="screenshot-item">
+      <img src="app-player-subtitles-dark.png" alt="The player settings tab" loading="lazy" decoding="async" />
+      <figcaption><strong>Every mpv setting</strong> → explained in plain language, type-checked, with a colour picker and Basic, Advanced and Expert levels</figcaption>
+    </figure>
+    <figure class="screenshot-item">
+      <img src="app-plugins-dark.png" alt="The Plugins tab" loading="lazy" decoding="async" />
+      <figcaption><strong>Every plugin setting</strong> → grouped, described and greyed out when they depend on something that's switched off</figcaption>
+    </figure>
+  </div>
+
+  <div class="screenshot-pair reveal" style="margin-top: 24px;">
+    <figure class="screenshot-item">
+      <img src="app-plugins-light.png" alt="The Plugins tab in light mode" loading="lazy" decoding="async" />
+      <figcaption><strong>Light and dark</strong> → follows your Windows theme, or choose with a click</figcaption>
+    </figure>
+    <figure class="screenshot-item">
+      <img src="app-merge-dark.png" alt="The update merge dialog" loading="lazy" decoding="async" />
+      <figcaption><strong>Your settings are safe</strong> → when an update changes something you've changed too, you choose. Nothing is written until you press Apply</figcaption>
+    </figure>
+  </div>
+
+  <div class="callout reveal" style="margin-top: 32px;">
+    <strong>Your settings are never overwritten without asking.</strong> Settings you haven't changed take the new defaults, scripts are updated, and a backup of every settings file is kept before it's replaced. <strong>Export config</strong> packs all your settings into one zip, and <strong>Import config</strong> unpacks it on another PC.
   </div>
 </section>
 
@@ -664,7 +752,7 @@
     </figure>
     <figure class="screenshot-item">
       <img src="screenshot-opensubs.png" alt="mpv-synth filmstrip timeline with thumbfast preview and osc-simplified controls" />
-      <figcaption><strong>Filmstrip &amp; controls</strong> → thumbfast preview hovering the timeline, osc-simplified pop-up controls</figcaption>
+      <figcaption><strong>Manual OpenSubtitles Search</strong> → Search for your subtitles regardless of filename by manually entering your search. Thumbfast preview hovering the timeline, osc-simplified pop-up controls</figcaption>
     </figure>
   </div>
 
@@ -675,7 +763,7 @@
     </figure>
     <figure class="screenshot-item">
       <img src="screenshot-stats.png" alt="mpv-synth statistics overlay" />
-      <figcaption><strong>Statistics overlay</strong> → press <kbd>t</kbd> for real-time playback diagnostics</figcaption>
+      <figcaption><strong>Statistics overlay</strong> → press <kbd>t</kbd> for real-time playback diagnostics. 29.97 fps source playing back at a smooth 240 fps</figcaption>
     </figure>
   </div>
 
@@ -695,24 +783,25 @@
 <section id="installation">
   <div class="section-label">Installation</div>
   <h2>Up and running in minutes.</h2>
-  <p class="lead reveal">The installer handles all dependencies: mpv, ffmpeg, VapourSynth, and the interpolation libraries, automatically.</p>
+  <p class="lead reveal">The app handles all dependencies: mpv, ffmpeg, yt-dlp, VapourSynth and the interpolation libraries, automatically.</p>
 
   <div class="tabs reveal" role="tablist">
-    <button class="tab-btn active" data-tab="install-player" role="tab">mpv-synth</button>
+    <button class="tab-btn active" data-tab="install-app" role="tab">The app</button>
+    <button class="tab-btn" data-tab="install-script" role="tab">Script install</button>
     <button class="tab-btn" data-tab="install-ext" role="tab">Browser Extension</button>
   </div>
 
-  <div id="install-player" class="tab-panel active">
+  <div id="install-app" class="tab-panel active">
     <div class="steps">
       <div class="step reveal">
         <div class="step-num">1</div>
         <div class="step-body">
           <h3>Download and extract</h3>
-          <p>Download the zip and extract it where you want the installation to live. <code>C:\Program Files\</code> is the recommended location.</p>
+          <p>Download the app zip from the latest release and extract it anywhere. <strong>Requirements:</strong> Windows 10 or 11 (64-bit) and an internet connection for the install. The app installs the Microsoft Edge WebView2 runtime for you if it's missing.</p>
           <p style="margin-top:16px">
-            <a href="https://github.com/AJCrowley/mpv-synth/releases/latest/download/mpv-synth.zip" class="btn btn-primary" style="font-size:14px; padding:10px 20px;">
+            <a href="https://github.com/AJCrowley/mpv-synth/releases/latest" class="btn btn-primary" style="font-size:14px; padding:10px 20px;">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-              Download mpv-synth.zip
+              Download the app
             </a>
           </p>
         </div>
@@ -720,9 +809,58 @@
       <div class="step reveal reveal-delay-1">
         <div class="step-num">2</div>
         <div class="step-body">
-          <h3>Run INSTALL.BAT (or right click and Run as Administrator in Windows 10)</h3>
-          <p>This single script downloads the latest versions of mpv, ffmpeg, ffprobe, yt-dlp, and VapourSynth<sup>*</sup>; registers file associations; creates Start Menu and AutoPlay entries; then removes itself.</p>
-          <p><strong>The install is interactive</strong>. Read the prompts as they appear. Defaults are set to the recommended choices throughout, with one exception: if your machine is more than roughly a decade old, choose <code>x86_64</code> at the first prompt rather than the default <code>x86_64-v3</code>. Any modern hardware should handle v3 fine.</p>
+          <h3>Run mpv-synth.exe</h3>
+          <p>Accept the administrator prompt. The app installs into <code>C:\Program Files\mpv-synth</code> by default, copies itself there, and registers the player with Windows. You can pick another folder with <strong>Change…</strong>.</p>
+        </div>
+      </div>
+      <div class="step reveal reveal-delay-2">
+        <div class="step-num">3</div>
+        <div class="step-body">
+          <h3>Choose your options</h3>
+          <p>Every option has a recommended default, so you can just press Install.</p>
+          <ul style="margin: 12px 0 0 20px; color: var(--text-2); font-size: 15px; line-height: 1.8;">
+            <li><strong>Player build:</strong> the faster <code>mpv-v3</code> build if your processor supports it.</li>
+            <li><strong>Picture mode:</strong> <em>Quality</em> for most PCs, <em>Performance</em> for older PCs and integrated graphics, including demanding 4K video.</li>
+            <li><strong>Language and subtitles:</strong> your language for audio and subtitles, and whether to show none, forced only, or always. Optionally download missing subtitles automatically.</li>
+            <li><strong>Smooth motion:</strong> frame interpolation on or off by default, the frame rate, and the largest video it should apply to.</li>
+            <li><strong>Shortcuts and file types:</strong> Start Menu, desktop, and making mpv-synth your media player.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="step reveal reveal-delay-3">
+        <div class="step-num">4</div>
+        <div class="step-body">
+          <h3>Press Install, then double-click a video</h3>
+          <p>mpv-synth registers itself as the default handler for common video formats. If Windows asks which app to use, select mpv-synth and tick <strong>"Always"</strong>. Everything after this is handled by the <strong>Update</strong> tab.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout reveal" style="margin-top: 24px;">
+      <strong>Playback stuttering?</strong> Open the <strong>mpv-synth</strong> tab and switch <strong>Picture mode</strong> to <strong>Performance</strong>. It uses a lighter renderer and simpler scaling to help older PCs cope. Smooth motion is demanding, so lower its frame rate or turn it off for large videos.
+    </div>
+    <div class="callout reveal" style="margin-top: 16px;">
+      <strong>Already using the script version?</strong> Run the app from the same folder. It recognises the install, shows what version of everything you have, and offers to create the Start Menu shortcut and file associations. Your settings are kept.
+    </div>
+  </div>
+
+  <div id="install-script" class="tab-panel">
+    <p class="reveal" style="color: var(--text-2); margin-bottom: 28px; font-size: 15px;">
+      The original script-based install is still maintained for people who prefer it. It uses the same files and the same settings as the app.
+    </p>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step-num">1</div>
+        <div class="step-body">
+          <h3>Download and extract the whole zip</h3>
+          <p>Download <strong>Source code (zip)</strong> from the latest release and extract all of it where you want the install to live. <code>C:\Program Files\mpv-synth</code> is recommended. Don't run <code>INSTALL.BAT</code> from inside the zip.</p>
+        </div>
+      </div>
+      <div class="step reveal reveal-delay-1">
+        <div class="step-num">2</div>
+        <div class="step-body">
+          <h3>Run INSTALL.BAT</h3>
+          <p>Accept the administrator prompt. It downloads mpv, ffmpeg, ffprobe, yt-dlp and VapourSynth, registers file associations, creates Start Menu and AutoPlay entries, then removes itself. If anything goes wrong it stays put, so you can run it again. A log of the last run is saved to <code>%TEMP%\mpv-synth-updater.log</code>.</p>
         </div>
       </div>
       <div class="step reveal reveal-delay-2">
@@ -735,32 +873,15 @@ alang=ja,jpn,en
 
 # preferred subtitle language
 slang=en,eng</code></pre>
-          <p>For subtitles to activate automatically, edit <code>portable_config\script-opts\auto-subs.conf</code> and set your match terms. A track is only selected if it matches <em>every</em> term in the list, so you can be as broad or as specific as you like:</p>
-          <pre style="margin-top: 12px; margin-bottom: 16px;"><code># English forced subs only (the default)
-match=en,forced
-
-# Any French subtitle track
-match=fr
-
-# Nothing auto-selects. mpv picks based on slang above
-enabled=no</code></pre>
-          <div class="callout" style="margin-top: 4px;">
-            The <code>match</code> list is comma-separated with no spaces. Each entry must appear somewhere in the subtitle track's name or language tag for it to be selected. The default <code>match=en,forced</code> targets tracks labelled something like <em>English (Forced)</em>.
-          </div>
         </div>
       </div>
       <div class="step reveal reveal-delay-3">
         <div class="step-num">4</div>
         <div class="step-body">
           <h3>Double-click a video</h3>
-          <p>mpv-synth registers itself as the default handler for common video formats. If Windows asks which app to use, select mpv-synth and tick <strong>"Always"</strong>. That's it. Everything else is handled automatically from this point forward.</p>
+          <p>If Windows asks which app to use, select mpv-synth and tick <strong>"Always"</strong>. Run <code>updater.bat</code> whenever you want to update everything.</p>
         </div>
       </div>
-    </div>
-
-    <div class="callout reveal" style="margin-top: 24px;">
-      <strong>Performance tip:</strong> mpv is extremely lightweight at its core. If playback is stuttering, open <code>portable_config\mpv.conf</code> and look at the <code>PERFORMANCE PROFILE</code> section. Setting <code>vo=gpu</code> and <code>gpu-context=d3d11</code> will make the biggest immediate difference. Any machine capable of running Windows 11 should handle mpv-synth smoothly.<br><br>
-      <strong>*</strong> VapourSynth have released R74, which is not yet compatible, so R73 will be used until such time as that changes. If you downloaded on April 5th and are having problems with VapourSynth, re-download and install the application, and the correct version of VapourSynth will be installed.
     </div>
   </div>
 
@@ -774,7 +895,7 @@ enabled=no</code></pre>
         <div class="step-num">1</div>
         <div class="step-body">
           <h3>Install the native messaging host</h3>
-          <p>Extract <code>installer\mpv-synth-extension.zip</code> in place. Then, inside the <code>native\</code> folder, right-click <strong>install.bat</strong> and choose "Run as Administrator". This registers the Python host that allows the browser to securely launch mpv. You only need to do this once.</p>
+          <p>At the end of the install, choose <strong>Set up browser extension</strong> and the app downloads the extension and shows these steps. To do it by hand, extract <code>installer\mpv-synth-extension.zip</code> in place. Then, inside the <code>native\</code> folder, right-click <strong>install.bat</strong> and choose "Run as Administrator". This registers the Python host that allows the browser to securely launch mpv. You only need to do this once.</p>
           <div class="callout" style="margin-top: 12px;">
             <strong>Prerequisite:</strong> Python 3 must be installed and on your PATH. Download from <a href="https://www.python.org/downloads/" target="_blank" style="color: var(--purple-ll);">python.org</a>. Make sure to check "Add Python to PATH" during installation.
           </div>
@@ -814,7 +935,7 @@ enabled=no</code></pre>
 <section id="usage">
   <div class="section-label">Usage</div>
   <h2>Everything you need, where you'd expect it.</h2>
-  <p class="lead reveal">All actions are available in the right-click menu with keyboard shortcuts displayed alongside them. Here are the ones you'll reach for most often.</p>
+  <p class="lead reveal">All actions are available in the right-click menu with keyboard shortcuts displayed alongside them. Here are the ones you'll reach for most often. The full guide is in the <a href="manual.pdf" style="color: var(--purple-ll);">user manual (PDF)</a>.</p>
 
   <div class="tabs reveal" role="tablist" style="margin-bottom: 28px;">
     <button class="tab-btn active" data-tab="usage-shortcuts" role="tab">Keyboard shortcuts (case sensitive)</button>
@@ -828,30 +949,33 @@ enabled=no</code></pre>
         <thead><tr><th>Key</th><th>Action</th></tr></thead>
         <tbody>
           <tr><td><kbd>Escape</kbd></td><td>Toggle fullscreen</td></tr>
-          <tr><td><kbd>Space</kbd></td><td>Play / Pause</td></tr>
+          <tr><td><kbd>Space</kbd></td><td>Play / pause</td></tr>
           <tr><td><kbd>q</kbd></td><td>Quit → position saved automatically</td></tr>
           <tr><td><kbd>← →</kbd></td><td>Seek 5 seconds; hold <kbd>Ctrl</kbd> for 5 minutes</td></tr>
           <tr><td><kbd>↑ ↓</kbd></td><td>Seek 30 seconds forward / back</td></tr>
           <tr><td><kbd>a</kbd> / <kbd>d</kbd></td><td>Previous / next chapter</td></tr>
           <tr><td><kbd>w</kbd> / <kbd>s</kbd></td><td>Step one frame forward / back</td></tr>
           <tr><td><kbd>,</kbd> / <kbd>.</kbd></td><td>Previous / next file in folder</td></tr>
-          <tr><td><kbd>[</kbd> / <kbd>]</kbd></td><td>Playback speed −10% / +10%</td></tr>
-          <tr><td><kbd>{</kbd> / <kbd>}</kbd></td><td>Playback speed ½× / 2×</td></tr>
-          <tr><td><kbd>Backspace</kbd></td><td>Reset playback speed</td></tr>
+          <tr><td><kbd>[</kbd> / <kbd>]</kbd></td><td>Playback speed down / up through your list of speeds</td></tr>
+          <tr><td><kbd>\</kbd></td><td>Reset playback speed</td></tr>
           <tr><td><kbd>-</kbd> / <kbd>=</kbd></td><td>Volume down / up</td></tr>
+          <tr><td><kbd>m</kbd></td><td>Mute</td></tr>
           <tr><td><kbd>v</kbd></td><td>Toggle subtitle visibility</td></tr>
           <tr><td><kbd>Ctrl+v</kbd></td><td>Cycle subtitle tracks</td></tr>
           <tr><td><kbd>Shift+s</kbd></td><td>Browse OpenSubtitles</td></tr>
           <tr><td><kbd>Alt+t</kbd></td><td>Download best-match subtitles from OpenSubtitles</td></tr>
           <tr><td><kbd>Alt+s</kbd></td><td>Manual OpenSubtitles search</td></tr>
           <tr><td><kbd>Ctrl+i</kbd></td><td>Toggle automatic ICC profile detection</td></tr>
-          <tr><td><kbd>Alt+`</kbd></td><td>VapourSynth off</td></tr>
-          <tr><td><kbd>Alt+5</kbd></td><td>VapourSynth 60fps</td></tr>
-          <tr><td><kbd>Alt+8</kbd></td><td>VapourSynth 120fps</td></tr>
-          <tr><td><kbd>I</kbd></td><td>Edit keyboard bindings &amp; menu</td></tr>
-          <tr><td><kbd>E</kbd></td><td>Edit player configuration</td></tr>
-          <tr><td><kbd>U</kbd></td><td>Update all components (mpv, ffmpeg, yt-dlp…)</td></tr>
+          <tr><td><kbd>Alt+`</kbd></td><td>Smooth motion off</td></tr>
+          <tr><td><kbd>Alt+1</kbd></td><td>Smooth motion at your display's native rate</td></tr>
+          <tr><td><kbd>Alt+2</kbd> … <kbd>Alt+6</kbd></td><td>Smooth motion at 30, 60, 90, 120 and 144 fps</td></tr>
+          <tr><td><kbd>p</kbd> / <kbd>P</kbd></td><td>Screenshot / screenshot without subtitles</td></tr>
+          <tr><td><kbd>e</kbd></td><td>Show the current file in Explorer</td></tr>
           <tr><td><kbd>t</kbd></td><td>Toggle statistics overlay</td></tr>
+          <tr><td><kbd>U</kbd></td><td>Open the app at the Update tab</td></tr>
+          <tr><td><kbd>I</kbd></td><td>Open the app at Menu &amp; Shortcuts</td></tr>
+          <tr><td><kbd>E</kbd></td><td>Open the app at the mpv-synth settings</td></tr>
+          <tr><td><kbd>Ctrl+e</kbd></td><td>Open the app at Plugins</td></tr>
         </tbody>
       </table>
     </div>
@@ -859,17 +983,24 @@ enabled=no</code></pre>
 
   <div id="usage-config" class="tab-panel">
     <p class="reveal" style="color: var(--text-2); font-size: 15px; margin-bottom: 24px;">
-      All shortcuts and right-click menu entries are defined in <code>portable_config\input.conf</code>.
-      Each line follows this pattern:
+      You rarely need to edit a file. The app has a tab for each kind of setting:
+    </p>
+    <ul class="reveal" style="margin: 0 0 24px 20px; color: var(--text-2); font-size: 15px; line-height: 1.9;">
+      <li><strong>Menu &amp; Shortcuts</strong> (<kbd>I</kbd>): keyboard and mouse bindings and the right-click menu.</li>
+      <li><strong>mpv-synth</strong> (<kbd>E</kbd>): the main player settings, with a Quality / Performance switch.</li>
+      <li><strong>Plugins</strong> (<kbd>Ctrl+e</kbd>): one page for every plugin.</li>
+    </ul>
+    <p class="reveal" style="color: var(--text-2); font-size: 15px; margin-bottom: 16px;">
+      Everything is also plain text, so you can edit the files by hand. Shortcuts and right-click menu entries live in <code>portable_config\input.conf</code>. Each line follows this pattern:
     </p>
     <pre class="reveal"><code>[key]    [action]    #menu: Top Level &gt; Submenu &gt; Item name</code></pre>
     <p class="reveal" style="color: var(--text-2); font-size: 15px; margin: 16px 0;">For example:</p>
     <pre class="reveal"><code>Right    seek 60    #menu: Navigate &gt; Skip &gt; 1 min forward</code></pre>
     <div class="callout reveal" style="margin-top: 16px;">
-      The <code>#menu:</code> portion is optional → omit it for a binding with no menu entry. Use <code>_</code> as the key for a menu entry with no keyboard shortcut. Each <code>&gt;</code> adds a submenu level. Open the file via Tools → Edit Config in the right-click menu, or press <kbd>I</kbd>.
+      The <code>#menu:</code> portion is optional → omit it for a binding with no menu entry. Use <code>_</code> as the key for a menu entry with no keyboard shortcut. Each <code>&gt;</code> adds a submenu level.
     </div>
     <p class="reveal" style="color: var(--text-2); font-size: 14px; margin-top: 20px;">
-      All plugin options live in <code>portable_config\script-opts\</code>, one <code>.conf</code> file per plugin, named accordingly. The main player options are in <code>portable_config\mpv.conf</code>. Each setting includes a comment describing what it does and its type, so you can edit them in any text editor.
+      Plugin options live in <code>portable_config\script-opts\</code>, one <code>.conf</code> file per plugin, and the main player options in <code>portable_config\mpv.conf</code>. Each plugin setting has a comment describing it. Every plugin written for mpv-synth can be disabled with its <em>enable</em> setting.
     </p>
   </div>
 
@@ -975,22 +1106,17 @@ max_concurrent=4</code></pre>
 <section id="support">
   <div class="coffee-block reveal">
     <div class="section-label" style="margin-bottom:20px">Support</div>
-    <h2 style="margin-bottom: 20px;">Free, forever. But time isn't.</h2>
+    <h2 style="margin-bottom: 20px;">Free, forever.</h2>
     <p>
       mpv-synth is and always will be free. No premium tier, no feature gates,
-      no ads. The code is on GitHub for anyone to read, fork, or contribute to.
+      no ads.
     </p>
     <p style="margin-top: 16px;">
-      What it isn't is cost-free to build. The plugins, the bug hunts, the
-      rendering pipeline deep dives. That's real time, and time is the one
-      thing you can't get back. A small donation says "keep going" in a way
-      that matters more than a star.
+      If mpv-synth has been useful, that's enough.
     </p>
-    <p style="margin-top: 16px;">
-      If mpv-synth has been useful, that's enough. If you'd like to see it grow
-      faster → a proper GUI for managing settings without touching conf files,
-      more plugins, better documentation, then a coffee helps make that happen
-      sooner rather than later.
+      If you'd like to help support
+      ongoing development, request features, or just say thanks, you can buy me
+      a coffee. Every contribution is massively appreciated.
     </p>
     <div class="coffee-actions">
       <a href="https://www.buymeacoffee.com/ajcrowley" target="_blank" class="btn btn-primary">
@@ -1008,48 +1134,20 @@ max_concurrent=4</code></pre>
   </div>
 </section>
 
-<!-- ══ ROADMAP ══ -->
-<section id="roadmap" style="border-top: 1px solid var(--border);">
-  <div class="section-label">What's next</div>
-  <h2>Roadmap.</h2>
-  <div class="steps" style="margin-top: 48px;">
-    <div class="step reveal">
-      <div class="step-num">→</div>
-      <div class="step-body">
-        <h3>Now → Player &amp; plugins</h3>
-        <p>The core player is stable and in daily use. Plugins are actively maintained. If something's broken, <a href="https://github.com/AJCrowley/mpv-synth/issues" target="_blank" style="color: var(--purple-ll);">open an issue</a>.</p>
-      </div>
-    </div>
-    <div class="step reveal reveal-delay-1">
-      <div class="step-num">→</div>
-      <div class="step-body">
-        <h3>Autumn → GUI testing</h3>
-        <p>A Tauri-based GUI is in development to manage settings, updates, and plugins without touching conf files. Internal testing begins this autumn.</p>
-      </div>
-    </div>
-    <div class="step reveal reveal-delay-2">
-      <div class="step-num">→</div>
-      <div class="step-body">
-        <h3>After testing → Full release</h3>
-        <p>Barring paid work getting in the way, a full public GUI release should follow, aimed at users of all technical levels, not just those comfortable editing config files.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ══ FOOTER ══ -->
 <footer>
   <a href="#" class="nav-logo" style="text-decoration:none; display:flex; align-items:center; gap:8px;">
-    <img src="mpv-logo.png" alt="" style="width:22px;height:22px;border-radius:5px;opacity:0.6;" />
+    <img src="app-icon.png" alt="" style="width:22px;height:22px;border-radius:5px;opacity:0.6;" />
     <span style="font-family: var(--font-display); font-weight:600; font-size:14px; color: var(--text-3);">mpv-synth</span>
   </a>
   <div class="footer-links">
     <a href="https://github.com/AJCrowley/mpv-synth/" target="_blank">GitHub</a>
     <a href="https://github.com/AJCrowley/mpv-synth/issues" target="_blank">Issues</a>
-    <a href="https://github.com/AJCrowley/mpv-synth/releases/latest/download/mpv-synth.zip">Download</a>
+    <a href="https://github.com/AJCrowley/mpv-synth/releases/latest">Download</a>
+    <a href="manual.pdf">Manual</a>
     <a href="https://www.buymeacoffee.com/ajcrowley" target="_blank">Support development</a>
   </div>
-  <span>Free &amp; open source</span>
+  <span>Free, forever.</span>
 </footer>
 
 <script>
