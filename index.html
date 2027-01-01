@@ -368,7 +368,7 @@
     .shortcut-table tr:last-child td { border-bottom: none; }
     .shortcut-table tr:hover td { background: rgba(255,255,255,0.025); }
     .shortcut-table td:first-child { font-family: var(--font-mono); font-size: 12px; }
-    kbd {
+     {
       font-family: var(--font-mono); font-size: 11px;
       background: var(--surface2); color: var(--text);
       padding: 2px 7px; border-radius: 4px;
@@ -482,8 +482,9 @@
     <a href="#app">The App</a>
     <a href="#installation">Install</a>
     <a href="#usage">Usage</a>
-    <a href="#support">Support</a>
-    <a href="https://github.com/AJCrowley/mpv-synth/releases/latest" class="nav-cta">
+    <a href="https://www.reddit.com/r/mpvsynth/">r/mpvsynth</a>
+    <a href="#support">Buy me a coffee</a>
+    <a href="https://github.com/AJCrowley/mpv-synth/releases/latest/download/mpv-synth.zip" class="nav-cta">
       Download
     </a>
   </div>
@@ -519,10 +520,13 @@
         automatic HDR colour management, a filmstrip timeline and OpenSubtitles
         integration. One app installs it, keeps it up to date, and lets you change
         every setting without touching a text file.
-      </p>      
+      </p>
+      <p style="margin-top:16px">
+        mpv-synth is fully translated into 21 languages. No more navigating menus in a language that's not your first language.
+      </p>
     </p>
     <div class="hero-actions">
-      <a href="https://github.com/AJCrowley/mpv-synth/releases/latest" class="btn btn-primary">
+      <a href="https://github.com/AJCrowley/mpv-synth/releases/latest/download/mpv-synth.zip" class="btn btn-primary">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
         Download mpv-synth
       </a>
@@ -584,7 +588,7 @@
           <h3>Download the app</h3>
           <p>Download the app zip from the latest release and extract it anywhere.</p>
           <p style="margin-top:16px">
-            <a href="https://github.com/AJCrowley/mpv-synth/releases/latest" class="btn btn-primary" style="font-size:14px; padding:10px 20px;">
+            <a href="https://github.com/AJCrowley/mpv-synth/releases/latest/download/mpv-synth.zip" class="btn btn-primary" style="font-size:14px; padding:10px 20px;">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
               Download the app
             </a>
@@ -624,7 +628,7 @@
     <div class="feature-card reveal">
       <div class="feature-icon">⚡</div>
       <h3>Frame Interpolation</h3>
-      <p>Full VapourSynth pipeline. Feed it any framerate. Match your display's refresh rate, stick to 60fps, or push 144. The presets in the right-click menu are just numbers in a config file: change them, add more, remove ones you don't need. Set it to activate automatically and limit by resolution, if your GPU handles 1080p fine but struggles at 4K, set a max resolution and it only kicks in below that. Entirely optional → the player works fine without it.</p>
+      <p>Full VapourSynth pipeline. Feed it any framerate. Match your display's refresh rate, stick to 60fps, or push 240. The presets in the right-click menu are just numbers in a config file: change them, add more, remove ones you don't need. Set it to activate automatically and limit by resolution, if your GPU handles 1080p fine but struggles at 4K, set a max resolution and it only kicks in below that. Entirely optional → the player works fine without it.</p>
     </div>
     <div class="feature-card reveal reveal-delay-1">
       <div class="feature-icon">🎨</div>
@@ -667,9 +671,19 @@
       <p>Every mpv setting and every plugin setting, explained in plain language, with the right control for each one: switches, drop-downs, sliders, tag boxes and a colour picker. Basic, Advanced and Expert levels keep it as simple or as deep as you like.</p>
     </div>
     <div class="feature-card reveal reveal-delay-2">
+      <div class="feature-icon">🔈</div>
+      <h3>Night Mode Audio</h3>
+      <p>Boost dialog and suppress loud noises so you don't miss a line and don't wake your neighbours up. Press <code>n</code> to toggle Night Mode audio on and off.</p>
+    </div>
+    <div class="feature-card reveal reveal-delay-2">
       <div class="feature-icon">⌨️</div>
       <h3>Menu &amp; Shortcut Editor</h3>
       <p>Change any keyboard or mouse binding by pressing the keys you want, and arrange the right-click menu with a simple path like <code>Tools &gt; Toggle Border</code>. Revert to the defaults whenever you like.</p>
+    </div>
+    <div class="feature-card reveal reveal-delay-2">
+      <div class="feature-icon">🗣️</div>
+      <h3>Everything in your native language</h3>
+      <p>mpv-synth has been translated into 21 different languages, so you're not left navigating an interface you don't understand.</p>
     </div>
   </div>
 </section>
@@ -959,6 +973,7 @@ slang=en,eng</code></pre>
           <tr><td><kbd>[</kbd> / <kbd>]</kbd></td><td>Playback speed down / up through your list of speeds</td></tr>
           <tr><td><kbd>\</kbd></td><td>Reset playback speed</td></tr>
           <tr><td><kbd>-</kbd> / <kbd>=</kbd></td><td>Volume down / up</td></tr>
+          <tr><td><kbd>n</kbd></td><td>Toggle Night Mode audio</td></tr>
           <tr><td><kbd>m</kbd></td><td>Mute</td></tr>
           <tr><td><kbd>n</kbd></td><td>Night mode: even out loud and quiet sound</td></tr>
           <tr><td><kbd>v</kbd></td><td>Toggle subtitle visibility</td></tr>
