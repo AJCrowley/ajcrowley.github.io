@@ -35,11 +35,11 @@ That's the experience mpv-synth delivers on Windows. Open a video file and it pl
 
 **OpenSubtitles Integration** — The opensubs plugin searches and downloads subtitles from OpenSubtitles and other providers directly from the right-click menu. Manual search, best-match download, or browse results, all without leaving the player. Supports login credentials for premium providers.
 
-**Simplified On-Screen Controls** — The osc-simplified plugin replaces mpv's default OSC with a clean, minimal control bar. Configurable skip buttons (left, right, middle click, each with its own seek duration), dark and light modes, and rounded corners. No clutter.
+**Simplified On-Screen Controls** — The osc-simplified plugin replaces mpv's default OSC with a clean, minimal control box that blurs the video behind it like frosted glass. The timeline fills with your Windows accent colour and marks the chapters, the skip buttons are configurable (left, right, middle click, each with its own seek duration), and there are dark and light modes. No clutter.
 
 **Dynamic Right-Click Menu** — The dyn_menu plugin builds a native Windows context menu from your input.conf bindings. Every shortcut you define appears in the menu automatically, organized by the menu path you specify. No separate menu config to maintain. Modified from the original mpv-menu-plugin for reliability.
 
-**Self-updating** — Press `U` from within the player to pull the latest versions of mpv, ffmpeg, yt-dlp, plugins, and the updater itself. The entire toolchain stays current with a single keypress, or run `updater.bat` directly without opening the player.
+**Self-updating** — Press `U` from within the player to open the mpv-synth app at its Update tab, which keeps the player, its plugins and everything it depends on current. With the script install, `U` or `updater.bat` updates mpv and the support software (ffmpeg, yt-dlp, Deno, VapourSynth, SVPflow, subliminal); mpv-synth's own scripts and settings are updated by the app.
 
 **Config Editor** — The config-editor plugin lets you open any conf file in your text editor or IDE of choice, straight from the right-click menu. Press `E` for mpv.conf, `I` for input.conf, or pick from the menu. Set your preferred editor once and it's one keypress away.
 
@@ -47,8 +47,8 @@ That's the experience mpv-synth delivers on Windows. Open a video file and it pl
 
 ## Quick Start
 
-1. Download and extract the latest release. `C:\Program Files\` is the recommended location.
-2. Run `INSTALL.BAT` (right-click and Run as Administrator on Windows 10).
+1. Download the app zip from the [latest release](https://github.com/AJCrowley/mpv-synth/releases/latest) and extract it anywhere.
+2. Run **mpv-synth.exe**, accept the administrator prompt and press **Install**.
 3. Double-click any video.
 
 Done.
@@ -59,9 +59,11 @@ Done.
 
 ### mpv-synth
 
-1. Download the zip and extract it where you want the installation to live. `C:\Program Files\` is the recommended location.
+The app is the recommended way to install, and the only one that updates mpv-synth itself. To install straight from the source download with scripts instead:
 
-2. Run `INSTALL.BAT`. This single script downloads the latest versions of mpv, ffmpeg, ffprobe, yt-dlp, and VapourSynth\*; registers file associations; creates Start Menu and AutoPlay entries; then removes itself. **The install is interactive**. Read the prompts as they appear. Defaults are set to the recommended choices throughout, with one exception: if your machine is more than roughly a decade old, choose `x86_64` at the first prompt rather than the default `x86_64-v3`. Any modern hardware should handle v3 fine.
+1. Download **Source code (zip)** from the latest release and extract the whole zip where you want the installation to live. `C:\Program Files\mpv-synth` is recommended.
+
+2. Run `INSTALL.BAT`. Accept the administrator prompt. It downloads mpv, ffmpeg, ffprobe, yt-dlp, Deno, VapourSynth (with its own portable Python), SVPflow and subliminal, registers file associations and creates Start Menu and AutoPlay entries. It asks no questions, and deletes itself once everything is installed. If a download fails it stays put, so you can run it again. A log of the last run is saved to `%TEMP%\mpv-synth-updater.log`.
 
 3. Set your language (optional, English by default). Open `portable_config\mpv.conf` and set your preferred language codes:
    ```
@@ -76,15 +78,13 @@ Done.
 
 4. Double-click a video. mpv-synth registers itself as the default handler for common video formats. If Windows asks which app to use, select mpv-synth and tick "Always".
 
-\* VapourSynth have released R74, which is not yet compatible, so R73 will be used until such time as that changes.
-
 ### Browser extensions
 
 The browser extensions are completely optional. mpv-synth works perfectly as a local player without them. They add a "Play in mpv-synth" right-click option to any page with embedded video in Chrome-family browsers and Firefox.
 
-1. Extract `installer\mpv-synth-extension.zip` in place. Then, inside the `native\` folder, right-click `install.bat` and choose "Run as Administrator". This registers the Python host that allows the browser to securely launch mpv. You only need to do this once. **Prerequisite:** Python 3 must be installed and on your PATH.
+1. Open the app, go to the **Update** tab and press **Install** on the **Browser extension** row. The app downloads the extension and registers the helper that lets the browser start the player. Nothing else needs installing. With the script install, extract `installer\mpv-synth-extension.zip` in place instead, then right-click `install.bat` in its `native\` folder and choose "Run as Administrator"; it uses the portable Python that comes with VapourSynth.
 
-2. Load the extension in your browser. **Chrome / Edge / Brave / Vivaldi:** Go to `chrome://extensions`, enable Developer Mode, click "Load unpacked", and select the `chrome\` folder. **Firefox:** Go to `about:debugging#/runtime/this-firefox`, click "Load Temporary Add-on...", navigate to the `firefox\` folder, and select `manifest.json`.
+2. Load the extension in your browser. **Chrome / Edge / Brave / Vivaldi:** Go to `chrome://extensions`, enable Developer Mode, click "Load unpacked", and select the `extension\chrome` folder in your install folder (or the `chrome` folder you extracted). **Firefox:** Go to `about:debugging#/runtime/this-firefox`, click "Load Temporary Add-on...", navigate to the `firefox` folder beside it, and select `manifest.json`.
 
 3. Click the mpv-synth icon in your toolbar. Fill in the mpv Location (the folder containing `mpv.exe`) and Config Location. If you installed to the default location, you can leave the pre-filled placeholders as-is. Click Save.
 
@@ -116,12 +116,13 @@ All actions are available in the right-click menu with keyboard shortcuts displa
 | `Alt+t` | Download best-match subtitles from OpenSubtitles |
 | `Alt+s` | Manual OpenSubtitles search |
 | `Ctrl+i` | Toggle automatic ICC profile detection |
-| `Alt+` | VapourSynth off |
-| `Alt+5` | VapourSynth 60fps |
-| `Alt+8` | VapourSynth 120fps |
-| `I` | Edit keyboard bindings & menu |
-| `E` | Edit player configuration |
-| `U` | Update all components (mpv, ffmpeg, yt-dlp…) |
+| ``Alt+` `` | Smooth motion off |
+| `Alt+1` | Smooth motion at your display's native rate |
+| `Alt+2` to `Alt+5` | Smooth motion at 60, 120, 144 and 240 fps |
+| `1` / `2` / `3` / `4` | Raise contrast / brightness / gamma / saturation; hold `Shift` to lower it |
+| `I` | Open the app at Menu & Shortcuts |
+| `E` | Open the app at the mpv-synth settings |
+| `U` | Open the app at the Update tab |
 | `t` | Toggle statistics overlay |
 
 ### Customising shortcuts and the right-click menu
@@ -168,7 +169,7 @@ mpv-synth is built on the work of a lot of talented people. Several plugins were
 - **opensubs** — OpenSubtitles search and download directly from the player. Supports multiple providers with optional login credentials.
 - **filmstrip** — filmstrip timeline with configurable generation and animation.
 - **icc-detect** — automatic ICC profile and HDR detection. Tone-maps HDR content on SDR displays using configurable algorithms.
-- **osc-simplified** — minimal on-screen control bar with configurable skip buttons, dark/light modes, and rounded corners.
+- **osc-simplified** — minimal on-screen control box with a blurred background, accent-colour timeline, configurable skip buttons, and dark/light modes.
 - **vapoursynth** — frame interpolation integration. VapourSynth filter management with configurable FPS presets and auto-apply rules.
 - **open-file-dialog** — native Windows file/folder open dialog integration.
 - **config-editor** — open any conf file in your text editor or IDE of choice from the right-click menu.

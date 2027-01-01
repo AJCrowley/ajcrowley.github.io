@@ -608,7 +608,7 @@
       </div>
     </div>
     <div class="callout reveal" style="margin-top: 24px;">
-      Prefer scripts to apps? The original script-based install is still maintained. See the <a href="#installation" style="color: var(--purple-ll);">install section</a>.
+      Prefer scripts to apps? You can also install straight from the source download. See the <a href="#installation" style="color: var(--purple-ll);">install section</a>.
     </div>
   </div>
 </section>
@@ -649,7 +649,7 @@
     <div class="feature-card reveal">
       <div class="feature-icon">🎛</div>
       <h3>Simplified On-Screen Controls</h3>
-      <p>The osc-simplified plugin replaces mpv's default OSC with a clean, minimal control bar. Configurable skip buttons (left, right, middle click, each with its own seek duration), dark and light modes, and rounded corners. No clutter.</p>
+      <p>The osc-simplified plugin replaces mpv's default OSC with a clean, minimal control box that blurs the video behind it like frosted glass. The timeline fills with your Windows accent colour and marks the chapters, the skip buttons are configurable (left, right, middle click, each with its own seek duration), and there are dark and light modes. No clutter.</p>
     </div>
     <div class="feature-card reveal reveal-delay-1">
       <div class="feature-icon">📋</div>
@@ -846,7 +846,7 @@
 
   <div id="install-script" class="tab-panel">
     <p class="reveal" style="color: var(--text-2); margin-bottom: 28px; font-size: 15px;">
-      The original script-based install is still maintained for people who prefer it. It uses the same files and the same settings as the app.
+      The app is the recommended way to install, and the only one that updates mpv-synth itself. The scripts are for people who prefer to install straight from the source download: they install everything the player needs and can keep that software current.
     </p>
     <div class="steps">
       <div class="step reveal">
@@ -860,7 +860,7 @@
         <div class="step-num">2</div>
         <div class="step-body">
           <h3>Run INSTALL.BAT</h3>
-          <p>Accept the administrator prompt. It downloads mpv, ffmpeg, ffprobe, yt-dlp and VapourSynth, registers file associations, creates Start Menu and AutoPlay entries, then removes itself. If anything goes wrong it stays put, so you can run it again. A log of the last run is saved to <code>%TEMP%\mpv-synth-updater.log</code>.</p>
+          <p>Accept the administrator prompt. It downloads mpv, ffmpeg, ffprobe, yt-dlp, Deno, VapourSynth (with its own portable Python), SVPflow and subliminal, registers file associations and creates Start Menu and AutoPlay entries. It asks no questions, and deletes itself once everything is installed. If a download fails it stays put, so you can run it again. A log of the last run is saved to <code>%TEMP%\mpv-synth-updater.log</code>.</p>
         </div>
       </div>
       <div class="step reveal reveal-delay-2">
@@ -879,7 +879,7 @@ slang=en,eng</code></pre>
         <div class="step-num">4</div>
         <div class="step-body">
           <h3>Double-click a video</h3>
-          <p>If Windows asks which app to use, select mpv-synth and tick <strong>"Always"</strong>. Run <code>updater.bat</code> whenever you want to update everything.</p>
+          <p>If Windows asks which app to use, select mpv-synth and tick <strong>"Always"</strong>. Run <code>updater.bat</code> whenever you want to update mpv and that support software. To update mpv-synth's own scripts and settings, use the app.</p>
         </div>
       </div>
     </div>
@@ -894,10 +894,10 @@ slang=en,eng</code></pre>
       <div class="step reveal">
         <div class="step-num">1</div>
         <div class="step-body">
-          <h3>Install the native messaging host</h3>
-          <p>At the end of the install, choose <strong>Set up browser extension</strong> and the app downloads the extension and shows these steps. To do it by hand, extract <code>installer\mpv-synth-extension.zip</code> in place. Then, inside the <code>native\</code> folder, right-click <strong>install.bat</strong> and choose "Run as Administrator". This registers the Python host that allows the browser to securely launch mpv. You only need to do this once.</p>
+          <h3>Install the extension files</h3>
+          <p>Open the app, go to the <strong>Update</strong> tab and press <strong>Install</strong> on the <strong>Browser extension</strong> row, or choose <strong>Set up browser extension</strong> at the end of the install. The app downloads the extension and registers the helper that lets the browser start the player. Nothing else needs installing.</p>
           <div class="callout" style="margin-top: 12px;">
-            <strong>Prerequisite:</strong> Python 3 must be installed and on your PATH. Download from <a href="https://www.python.org/downloads/" target="_blank" style="color: var(--purple-ll);">python.org</a>. Make sure to check "Add Python to PATH" during installation.
+            <strong>Using the script install?</strong> Extract <code>installer\mpv-synth-extension.zip</code> in place, then right-click <strong>install.bat</strong> in its <code>native\</code> folder and choose "Run as Administrator". It uses the portable Python that comes with VapourSynth.
           </div>
         </div>
       </div>
@@ -905,8 +905,8 @@ slang=en,eng</code></pre>
         <div class="step-num">2</div>
         <div class="step-body">
           <h3>Load the extension in your browser</h3>
-          <p><strong>Chrome / Edge / Brave / Vivaldi:</strong> Go to <code>chrome://extensions</code>, enable Developer Mode, click "Load unpacked", and select the <code>chrome\</code> folder.</p>
-          <p style="margin-top: 8px;"><strong>Firefox:</strong> Go to <code>about:debugging#/runtime/this-firefox</code>, click "Load Temporary Add-on…", navigate to the <code>firefox\</code> folder, and select <code>manifest.json</code>. For a permanent install, see the README inside the extension zip.</p>
+          <p><strong>Chrome / Edge / Brave / Vivaldi:</strong> Go to <code>chrome://extensions</code>, enable Developer Mode, click "Load unpacked", and select the <code>extension\chrome</code> folder in your install folder (or the <code>chrome</code> folder you extracted).</p>
+          <p style="margin-top: 8px;"><strong>Firefox:</strong> Go to <code>about:debugging#/runtime/this-firefox</code>, click "Load Temporary Add-on…", navigate to the <code>firefox</code> folder beside it, and select <code>manifest.json</code>. For a permanent install, see the README inside the extension zip.</p>
         </div>
       </div>
       <div class="step reveal reveal-delay-2">
@@ -960,6 +960,7 @@ slang=en,eng</code></pre>
           <tr><td><kbd>\</kbd></td><td>Reset playback speed</td></tr>
           <tr><td><kbd>-</kbd> / <kbd>=</kbd></td><td>Volume down / up</td></tr>
           <tr><td><kbd>m</kbd></td><td>Mute</td></tr>
+          <tr><td><kbd>n</kbd></td><td>Night mode: even out loud and quiet sound</td></tr>
           <tr><td><kbd>v</kbd></td><td>Toggle subtitle visibility</td></tr>
           <tr><td><kbd>Ctrl+v</kbd></td><td>Cycle subtitle tracks</td></tr>
           <tr><td><kbd>Shift+s</kbd></td><td>Browse OpenSubtitles</td></tr>
@@ -968,7 +969,8 @@ slang=en,eng</code></pre>
           <tr><td><kbd>Ctrl+i</kbd></td><td>Toggle automatic ICC profile detection</td></tr>
           <tr><td><kbd>Alt+`</kbd></td><td>Smooth motion off</td></tr>
           <tr><td><kbd>Alt+1</kbd></td><td>Smooth motion at your display's native rate</td></tr>
-          <tr><td><kbd>Alt+2</kbd> … <kbd>Alt+6</kbd></td><td>Smooth motion at 30, 60, 90, 120 and 144 fps</td></tr>
+          <tr><td><kbd>Alt+2</kbd> … <kbd>Alt+5</kbd></td><td>Smooth motion at 60, 120, 144 and 240 fps</td></tr>
+          <tr><td><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd> / <kbd>4</kbd></td><td>Raise contrast / brightness / gamma / saturation; hold <kbd>Shift</kbd> to lower it</td></tr>
           <tr><td><kbd>p</kbd> / <kbd>P</kbd></td><td>Screenshot / screenshot without subtitles</td></tr>
           <tr><td><kbd>e</kbd></td><td>Show the current file in Explorer</td></tr>
           <tr><td><kbd>t</kbd></td><td>Toggle statistics overlay</td></tr>
@@ -1067,7 +1069,7 @@ max_concurrent=4</code></pre>
     <a href="https://github.com/AJCrowley/mpv-synth" target="_blank" class="credit-card reveal">
       <span class="badge original">Original</span>
       <h4>osc-simplified</h4>
-      <p>Minimal on-screen control bar with configurable skip buttons, dark/light modes, and rounded corners.</p>
+      <p>Minimal on-screen control box with a blurred background, accent-colour timeline, configurable skip buttons, and dark/light modes.</p>
     </a>
     <a href="https://github.com/AJCrowley/mpv-synth" target="_blank" class="credit-card reveal reveal-delay-2">
       <span class="badge original">Original</span>
